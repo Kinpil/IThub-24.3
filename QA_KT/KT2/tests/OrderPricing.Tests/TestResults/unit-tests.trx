@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="7e62331f-ad0f-4cb1-a81a-674ab9f9fe5d" name="samoi@KAELOR 2026-12-05 03:18:33" runUser="KAELOR\samoi" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-05T03:18:33.5700704+03:00" queuing="2026-12-05T03:18:33.5700705+03:00" start="2026-12-05T03:18:33.2663835+03:00" finish="2026-12-05T03:18:33.5897382+03:00" />
+  <TestSettings name="default" id="60fb3db1-e467-41a1-94c5-6e64152bbdf0">
+    <Deployment runDeploymentRoot="samoi_KAELOR_2026-12-05_03_18_33" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="dc0fd33f-4b37-490e-90b4-44d848a0859e" testId="cd77f079-6377-337c-d5c3-0ff3b01dd7fb" testName="Rounding_FractionalSubtotal_RoundsCorrectly" computerName="KAELOR" duration="00:00:00.0000416" startTime="2026-12-05T03:18:33.5401469+03:00" endTime="2026-12-05T03:18:33.5405198+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dc0fd33f-4b37-490e-90b4-44d848a0859e" />
+    <UnitTestResult executionId="9b618801-c4db-49c9-83aa-00d48940c00c" testId="bcf2b999-8e35-6ea1-7b45-c7193e6da708" testName="LoyaltyAndDiscount_6000_DoesNotStack" computerName="KAELOR" duration="00:00:00.0001357" startTime="2026-12-05T03:18:33.5227507+03:00" endTime="2026-12-05T03:18:33.5229064+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9b618801-c4db-49c9-83aa-00d48940c00c">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;5400&gt;. Фактически: &lt;5100,00&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.LoyaltyAndDiscount_6000_DoesNotStack() in C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\PriceCalculatorTests.cs:line 76&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="52096ab6-6d5f-438e-804c-02e64cefc9f7" testId="4acc2595-031d-d8b0-c3d6-528309134b1f" testName="LoyaltyOnly_1000_TotalIs1200" computerName="KAELOR" duration="00:00:00.0000476" startTime="2026-12-05T03:18:33.5226537+03:00" endTime="2026-12-05T03:18:33.5227389+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52096ab6-6d5f-438e-804c-02e64cefc9f7" />
+    <UnitTestResult executionId="9a338b37-9955-4d64-bba7-b49d7715a390" testId="137ceee5-1463-e840-e13b-b252943632e6" testName="ExpressDelivery_1000_TotalIs1500" computerName="KAELOR" duration="00:00:00.0000296" startTime="2026-12-05T03:18:33.5400920+03:00" endTime="2026-12-05T03:18:33.5401409+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a338b37-9955-4d64-bba7-b49d7715a390" />
+    <UnitTestResult executionId="31c803f3-99c7-4993-a275-724e07d2e977" testId="231e048b-302c-10b5-2c52-1c357aaceaef" testName="FreeDelivery_At4000_TotalIs4000" computerName="KAELOR" duration="00:00:00.0000561" startTime="2026-12-05T03:18:33.5399695+03:00" endTime="2026-12-05T03:18:33.5400738+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="31c803f3-99c7-4993-a275-724e07d2e977" />
+    <UnitTestResult executionId="52676742-9392-495d-8767-6dece6143d43" testId="e0014e99-8255-4ffe-4e7f-fcb1eeed4509" testName="DiscountBoundary_5000_HasDiscount" computerName="KAELOR" duration="00:00:00.0076601" startTime="2026-12-05T03:18:33.5148458+03:00" endTime="2026-12-05T03:18:33.5226148+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52676742-9392-495d-8767-6dece6143d43">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;4750&gt;. Фактически: &lt;5000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.DiscountBoundary_5000_HasDiscount() in C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\PriceCalculatorTests.cs:line 59&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a094f03f-63f0-4ccf-bc3c-aa3a48abab23" testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" testName="RegularOrder_1000WithoutLoyalty_TotalIs1300" computerName="KAELOR" duration="00:00:00.0024444" startTime="2026-12-05T03:18:33.4997568+03:00" endTime="2026-12-05T03:18:33.5118117+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a094f03f-63f0-4ccf-bc3c-aa3a48abab23" />
+    <UnitTestResult executionId="eed4c5df-0b40-4eaa-a75a-87d726d51300" testId="2092beab-eda9-3449-3901-5ea92637fb40" testName="MinBoundary_Zero_TotalIs300" computerName="KAELOR" duration="00:00:00.0001200" startTime="2026-12-05T03:18:33.5138212+03:00" endTime="2026-12-05T03:18:33.5140163+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eed4c5df-0b40-4eaa-a75a-87d726d51300" />
+    <UnitTestResult executionId="0a43ec46-1ee0-496b-8b9c-406999731b3d" testId="b0ab5ffe-3fd2-2c0f-3709-5970ee848e74" testName="AboveMax_ThrowsException" computerName="KAELOR" duration="00:00:00.0000879" startTime="2026-12-05T03:18:33.5146479+03:00" endTime="2026-12-05T03:18:33.5147696+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a43ec46-1ee0-496b-8b9c-406999731b3d" />
+    <UnitTestResult executionId="0a28bb64-af58-4f2e-b4e2-a761b8ef0b92" testId="e2ebe53d-a5cf-8bda-ecd9-c5960dc7ce06" testName="MaxBoundary_100000_TotalIs95000" computerName="KAELOR" duration="00:00:00.0000481" startTime="2026-12-05T03:18:33.5141535+03:00" endTime="2026-12-05T03:18:33.5142377+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a28bb64-af58-4f2e-b4e2-a761b8ef0b92" />
+    <UnitTestResult executionId="7531dc27-9841-42aa-bbf4-ef97efdb18b6" testId="f4a6e8c6-6df3-1b54-7350-69330501c687" testName="BelowZero_ThrowsException" computerName="KAELOR" duration="00:00:00.0003601" startTime="2026-12-05T03:18:33.5142475+03:00" endTime="2026-12-05T03:18:33.5146323+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7531dc27-9841-42aa-bbf4-ef97efdb18b6" />
+    <UnitTestResult executionId="058a04ce-4328-4cbb-800e-8e7682eecff7" testId="eb452d36-0818-baf3-1a78-b88b05bf6a0f" testName="DiscountBoundary_4999_NoDiscount" computerName="KAELOR" duration="00:00:00.0000399" startTime="2026-12-05T03:18:33.5147789+03:00" endTime="2026-12-05T03:18:33.5148387+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="058a04ce-4328-4cbb-800e-8e7682eecff7" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="RegularOrder_1000WithoutLoyalty_TotalIs1300" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="f1162bb7-d75d-3049-9a15-efc939b2d84f">
+      <Execution id="a094f03f-63f0-4ccf-bc3c-aa3a48abab23" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RegularOrder_1000WithoutLoyalty_TotalIs1300" />
+    </UnitTest>
+    <UnitTest name="MaxBoundary_100000_TotalIs95000" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="e2ebe53d-a5cf-8bda-ecd9-c5960dc7ce06">
+      <Execution id="0a28bb64-af58-4f2e-b4e2-a761b8ef0b92" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="MaxBoundary_100000_TotalIs95000" />
+    </UnitTest>
+    <UnitTest name="Rounding_FractionalSubtotal_RoundsCorrectly" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="cd77f079-6377-337c-d5c3-0ff3b01dd7fb">
+      <Execution id="dc0fd33f-4b37-490e-90b4-44d848a0859e" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="Rounding_FractionalSubtotal_RoundsCorrectly" />
+    </UnitTest>
+    <UnitTest name="AboveMax_ThrowsException" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="b0ab5ffe-3fd2-2c0f-3709-5970ee848e74">
+      <Execution id="0a43ec46-1ee0-496b-8b9c-406999731b3d" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AboveMax_ThrowsException" />
+    </UnitTest>
+    <UnitTest name="DiscountBoundary_5000_HasDiscount" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="e0014e99-8255-4ffe-4e7f-fcb1eeed4509">
+      <Execution id="52676742-9392-495d-8767-6dece6143d43" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="DiscountBoundary_5000_HasDiscount" />
+    </UnitTest>
+    <UnitTest name="ExpressDelivery_1000_TotalIs1500" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="137ceee5-1463-e840-e13b-b252943632e6">
+      <Execution id="9a338b37-9955-4d64-bba7-b49d7715a390" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_1000_TotalIs1500" />
+    </UnitTest>
+    <UnitTest name="MinBoundary_Zero_TotalIs300" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="2092beab-eda9-3449-3901-5ea92637fb40">
+      <Execution id="eed4c5df-0b40-4eaa-a75a-87d726d51300" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="MinBoundary_Zero_TotalIs300" />
+    </UnitTest>
+    <UnitTest name="FreeDelivery_At4000_TotalIs4000" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="231e048b-302c-10b5-2c52-1c357aaceaef">
+      <Execution id="31c803f3-99c7-4993-a275-724e07d2e977" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="FreeDelivery_At4000_TotalIs4000" />
+    </UnitTest>
+    <UnitTest name="LoyaltyOnly_1000_TotalIs1200" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="4acc2595-031d-d8b0-c3d6-528309134b1f">
+      <Execution id="52096ab6-6d5f-438e-804c-02e64cefc9f7" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyOnly_1000_TotalIs1200" />
+    </UnitTest>
+    <UnitTest name="BelowZero_ThrowsException" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="f4a6e8c6-6df3-1b54-7350-69330501c687">
+      <Execution id="7531dc27-9841-42aa-bbf4-ef97efdb18b6" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="BelowZero_ThrowsException" />
+    </UnitTest>
+    <UnitTest name="LoyaltyAndDiscount_6000_DoesNotStack" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="bcf2b999-8e35-6ea1-7b45-c7193e6da708">
+      <Execution id="9b618801-c4db-49c9-83aa-00d48940c00c" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyAndDiscount_6000_DoesNotStack" />
+    </UnitTest>
+    <UnitTest name="DiscountBoundary_4999_NoDiscount" storage="c:\users\samoi\onedrive\документы\github\ithub-24.3\qa_kt\kt2\tests\orderpricing.tests\bin\debug\net8.0\orderpricing.tests.dll" id="eb452d36-0818-baf3-1a78-b88b05bf6a0f">
+      <Execution id="058a04ce-4328-4cbb-800e-8e7682eecff7" />
+      <TestMethod codeBase="C:\Users\samoi\OneDrive\Документы\GitHub\IThub-24.3\QA_KT\KT2\tests\OrderPricing.Tests\bin\Debug\net8.0\OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="DiscountBoundary_4999_NoDiscount" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="cd77f079-6377-337c-d5c3-0ff3b01dd7fb" executionId="dc0fd33f-4b37-490e-90b4-44d848a0859e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bcf2b999-8e35-6ea1-7b45-c7193e6da708" executionId="9b618801-c4db-49c9-83aa-00d48940c00c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4acc2595-031d-d8b0-c3d6-528309134b1f" executionId="52096ab6-6d5f-438e-804c-02e64cefc9f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="137ceee5-1463-e840-e13b-b252943632e6" executionId="9a338b37-9955-4d64-bba7-b49d7715a390" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="231e048b-302c-10b5-2c52-1c357aaceaef" executionId="31c803f3-99c7-4993-a275-724e07d2e977" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e0014e99-8255-4ffe-4e7f-fcb1eeed4509" executionId="52676742-9392-495d-8767-6dece6143d43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" executionId="a094f03f-63f0-4ccf-bc3c-aa3a48abab23" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2092beab-eda9-3449-3901-5ea92637fb40" executionId="eed4c5df-0b40-4eaa-a75a-87d726d51300" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b0ab5ffe-3fd2-2c0f-3709-5970ee848e74" executionId="0a43ec46-1ee0-496b-8b9c-406999731b3d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e2ebe53d-a5cf-8bda-ecd9-c5960dc7ce06" executionId="0a28bb64-af58-4f2e-b4e2-a761b8ef0b92" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f4a6e8c6-6df3-1b54-7350-69330501c687" executionId="7531dc27-9841-42aa-bbf4-ef97efdb18b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eb452d36-0818-baf3-1a78-b88b05bf6a0f" executionId="058a04ce-4328-4cbb-800e-8e7682eecff7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="12" executed="12" passed="10" failed="2" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>
